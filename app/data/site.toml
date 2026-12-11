@@ -68,8 +68,9 @@ employer = "Salesforce"
 employer_url = "https://www.salesforce.com"
 role = "Software Engineering SMTS — Mississauga, ON, Canada"
 bullets = [
-  "Building Informatica Cloud Application Integration for 1000+ enterprise customers",
-  "Java, Spring Boot, Microservices, Gradle, AI, Codex, Open Code, Claude Code"
+  "Building Cloud Application Integration for 1000+ enterprise customers",
+  "Java, Spring Boot, Spring AI, Jakarta EE, Microservice, Gradle",
+  "AI, Codex, Claude Code, MCP, Agentic Enterprise"
 ]
 
 [[experience]]
@@ -128,7 +129,8 @@ duration = "3 years"
 institution = "Seneca Polytechnic, Toronto, ON, Canada"
 
 [skills]
-top = ["Java", "Kotlin", "Microservices", "Spring Boot", "Jakarta EE", "Google Cloud Platform", "SQL"]
+top = ["Java", "Kotlin", "Microservices", "Spring Boot", "Jakarta EE", "Google Cloud Platform", "SQL",
+       "AI", "Claude Code", "Codex", "MCP"]
 
 [skill_links]
 "Java" = "https://www.oracle.com/java/"
@@ -184,16 +186,20 @@ class_name = "tag tag-large me-1 mb-1"
 [[skill_categories]]
 name = "AI / ML"
 [[skill_categories.items]]
+name = "Claude Code"
+link_key = "Claude Code"
+class_name = "tag me-1 mb-1"
+[[skill_categories.items]]
 name = "Codex"
 link_key = "Codex"
 class_name = "tag me-1 mb-1"
 [[skill_categories.items]]
-name = "Open Code"
-link_key = "Open Code"
+name = "MCP"
+link_key = "MCP"
 class_name = "tag me-1 mb-1"
 [[skill_categories.items]]
-name = "Claude Code"
-link_key = "Claude Code"
+name = "Agentic Enterprise"
+link_key = "Agentic Enterprise"
 class_name = "tag me-1 mb-1"
 
 [[skill_categories]]

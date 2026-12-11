@@ -29,7 +29,10 @@ defineProps<{
 
         <div class="mb-4">
           <p class="fw-semibold mb-2">Top Skills</p>
-          <SkillTag v-for="skill in topSkills" :key="skill" :name="skill" :href="skillUrl(skill)" class-name="tag text-wrap me-1 mb-1" />
+          <template v-for="(skill, index) in topSkills" :key="skill">
+            <br v-if="index === 7">
+            <SkillTag :name="skill" :href="skillUrl(skill)" class-name="tag text-wrap me-1 mb-1" />
+          </template>
         </div>
 
         <section class="mb-5">
