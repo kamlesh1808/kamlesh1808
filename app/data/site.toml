@@ -68,9 +68,9 @@ employer = "Salesforce"
 employer_url = "https://www.salesforce.com"
 role = "Software Engineering SMTS — Mississauga, ON, Canada"
 bullets = [
-  "Building Cloud Application Integration for 1000+ enterprise customers",
+  "Building Cloud Data and Application Integration for 1000+ enterprise customers",
   "Java, Spring Boot, Spring AI, Jakarta EE, Microservice, Gradle",
-  "AI, Codex, Claude Code, MCP, Agentic Enterprise"
+  "AI, Agentic Enterprise, Codex, Claude Code, MCP"
 ]
 
 [[experience]]
@@ -130,7 +130,7 @@ institution = "Seneca Polytechnic, Toronto, ON, Canada"
 
 [skills]
 top = ["Java", "Kotlin", "Microservices", "Spring Boot", "Jakarta EE", "Google Cloud Platform", "SQL",
-       "AI", "Claude Code", "Codex", "MCP"]
+       "AI", "Agentic AI", "Claude Code", "Codex", "MCP"]
 
 [skill_links]
 "Java" = "https://www.oracle.com/java/"

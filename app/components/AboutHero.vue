@@ -19,7 +19,10 @@ defineProps<{ profile: Profile; contact: Contact }>()
             :target="link.external ? '_blank' : undefined"
             :rel="link.external ? 'noreferrer noopener' : undefined"
             :aria-label="link.ariaLabel"
-          ><i :class="link.iconClass" aria-hidden="true" /></a>
+          >
+            <i v-if="link.iconClass" :class="link.iconClass" aria-hidden="true" />
+            <span v-if="link.displayLabel || !link.iconClass">{{ link.displayLabel || link.ariaLabel }}</span>
+          </a>
         </span>
       </p>
     </div>

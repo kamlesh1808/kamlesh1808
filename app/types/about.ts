@@ -39,6 +39,7 @@ export interface ContactLink {
   url: string
   ariaLabel: string
   iconClass: string
+  displayLabel?: string
   external: boolean
   showInFooter: boolean
 }

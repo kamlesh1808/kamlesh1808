@@ -50,6 +50,7 @@ const contactLinks = asTableArray(contact?.links).map(link => ({
   url: asString(link?.url),
   ariaLabel: asString(link?.label),
   iconClass: asString(link?.icon_class),
+  displayLabel: asOptionalString(link?.display_label),
   external: asBoolean(link?.external),
   showInFooter: asBoolean(link?.show_in_footer),
 }))

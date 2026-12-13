@@ -75,4 +75,12 @@ ULID fits what I wanted:
 
 Both formats reveal roughly when an ID was created. I would not use either as a password or access token. For authentication, I use a separate secret designed to be unpredictable.
 
-For more detail, I recommend the [ULID specification](https://github.com/ulid/spec), the [UUIDv7 section of RFC 9562](https://www.rfc-editor.org/rfc/rfc9562.html#name-uuid-version-7), and [ulid-creator](https://github.com/f4b6a3/ulid-creator), a Java library for generating ULIDs. Thank you for reading, and thanks to everyone maintaining these open specifications and libraries. I hope this helps you choose an ID format that fits your system.
+Thank you for reading, and thanks to everyone maintaining these open specifications and libraries. I hope this helps you choose an ID format that fits your system.
+
+## References
+
+- [Crockford’s Base32](https://www.crockford.com/base32.html)
+- [ULID specification](https://github.com/ulid/spec)
+- [UUID version 7 — RFC 9562](https://www.rfc-editor.org/rfc/rfc9562.html#name-uuid-version-7)
+- [PostgreSQL `uuid` type](https://www.postgresql.org/docs/current/datatype-uuid.html)
+- [ulid-creator](https://github.com/f4b6a3/ulid-creator), a Java library for generating ULIDs
